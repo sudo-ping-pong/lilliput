@@ -4,29 +4,38 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lilliput support</title>
-<style>
-  :root { color-scheme: light dark; --ink: #14204a; --soft: #4a557c; --paper: #fbf6ee; --link: #1f6fd0; }
-  @media (prefers-color-scheme: dark) { :root { --ink: #f4efe6; --soft: #b9bfda; --paper: #0e1330; --link: #9db4ff; } }
-  body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 -apple-system, system-ui, sans-serif; }
-  main { max-width: 40rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
-  h1, h2 { font-family: ui-serif, "New York", Georgia, serif; line-height: 1.25; }
-  h2 { margin-top: 2rem; font-size: 1.3rem; }
-  a { color: var(--link); }
-  .soft { color: var(--soft); }
-</style>
+<meta name="description" content="Lilliput turns your iPhone's forecast into a tiny living city.">
+<meta property="og:title" content="Lilliput support">
+<meta property="og:description" content="Lilliput turns your iPhone's forecast into a tiny living city.">
+<meta property="og:image" content="https://sudo-ping-pong.github.io/lilliput/assets/day/05.jpg">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
-<main>
-<h1>Lilliput support</h1>
-<p>Lilliput turns your forecast into a tiny living city. Questions, problems and ideas are welcome.</p>
-<p>Email <a href="mailto:snuman402@gmail.com">snuman402@gmail.com</a>. It helps to include your iPhone model and iOS version.</p>
+<body class="page">
+<header class="sky">
+<nav class="wrap"><a class="brand" href="./"><img src="assets/icon.png" alt="">Lilliput</a><div class="links"><a href="support.html">Support</a><a href="privacy.html">Privacy</a></div></nav>
+<div class="wrap title"><h1>How can we help?</h1></div>
+</header>
+<main class="wrap narrow">
+<div class="sheet">
+<h2>Write to us</h2>
+<p>Questions, problems and ideas are all welcome. It helps to include your iPhone model and iOS version.</p>
+<p><a class="button" href="mailto:snuman402@gmail.com?subject=Lilliput">Email support</a></p>
+<p class="updated">snuman402@gmail.com</p>
 <h2>Common questions</h2>
-<p><strong>The forecast does not update.</strong> Check your internet connection, then open the app again.</p>
-<p><strong>My boat flag is missing.</strong> Open Settings in the app, then Tip jar, then Restore my flag, and type your name again if needed. Hidden worlds have no boat, and the boat stays in during thunderstorms.</p>
-<p><strong>I want a refund for a tip.</strong> Apple handles payments: ask at <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
-<p><strong>I am not getting notifications.</strong> Turn them on in the app under Settings, Notifications, and allow them for Lilliput in the iPhone's Settings.</p>
-<p><a href="privacy.html">Privacy policy</a></p>
-<p class="soft">Made by Syed Numan Ahmed. Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0). Forecasts are not official weather warnings.</p>
+<details><summary>The forecast does not update</summary><p>Check your internet connection, then open the app again.</p></details>
+<details><summary>The weather is for the wrong place</summary><p>Open the places list and choose a saved city, or use your location. If you denied location, you can allow it for Lilliput in the iPhone's Settings.</p></details>
+<details><summary>I am not getting notifications</summary><p>Turn them on in the app under Settings, Notifications, and allow them for Lilliput in the iPhone's Settings.</p></details>
+<details><summary>My boat flag is missing</summary><p>In the app, open Settings, then Tip jar, then Restore my flag. Type your name again if needed. Hidden worlds have no boat, and the boat stays in during thunderstorms.</p></details>
+<details><summary>I want a refund for a tip</summary><p>Apple handles all payments. Ask at <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p></details>
+<details><summary>How do I stop the movement?</summary><p>Turn on Calm motion in the app's Settings. The app also follows Reduce Motion on your iPhone.</p></details>
+</div>
 </main>
+<footer>
+<p><a href="./">Lilliput</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a></p>
+<p>Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0). Forecasts are not official weather warnings.</p>
+<p>© 2026 Syed Numan Ahmed</p>
+</footer>
 </body>
 </html>

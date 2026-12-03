@@ -3,30 +3,124 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lilliput support</title>
-<style>
-  :root { color-scheme: light dark; --ink: #14204a; --soft: #4a557c; --paper: #fbf6ee; --link: #1f6fd0; }
-  @media (prefers-color-scheme: dark) { :root { --ink: #f4efe6; --soft: #b9bfda; --paper: #0e1330; --link: #9db4ff; } }
-  body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 -apple-system, system-ui, sans-serif; }
-  main { max-width: 40rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
-  h1, h2 { font-family: ui-serif, "New York", Georgia, serif; line-height: 1.25; }
-  h2 { margin-top: 2rem; font-size: 1.3rem; }
-  a { color: var(--link); }
-  .soft { color: var(--soft); }
-</style>
+<title>Lilliput: your weather, in miniature</title>
+<meta name="description" content="Lilliput turns your iPhone's forecast into a tiny living city.">
+<meta property="og:title" content="Lilliput: your weather, in miniature">
+<meta property="og:description" content="Lilliput turns your iPhone's forecast into a tiny living city.">
+<meta property="og:image" content="https://sudo-ping-pong.github.io/lilliput/assets/day/05.jpg">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
+<body class="home">
+<div class="bar">
+<nav class="wrap"><a class="brand" href="./"><img src="assets/icon.png" alt="">Lilliput</a><div class="links"><a href="support.html">Support</a><a href="privacy.html">Privacy</a></div></nav>
+</div>
+
+<header class="hero">
+<p class="eyebrow">Lilliput</p>
+<h1>Your weather,<br><span class="glow">in miniature.</span></h1>
+<p class="lede">A tiny living city that follows your sky and your clock.</p>
+<span class="soon">Coming soon to iPhone</span>
+<div class="phone"><div class="screen"><img src="assets/hero.jpg" alt="Lilliput showing a harbour city under an evening sky" width="522" height="1130"></div><span class="island"></span></div>
+</header>
+
 <main>
-<h1>Lilliput support</h1>
-<p>Lilliput turns your forecast into a tiny living city. Questions, problems and ideas are welcome.</p>
-<p>Email <a href="mailto:snuman402@gmail.com">snuman402@gmail.com</a>. It helps to include your iPhone model and iOS version.</p>
-<h2>Common questions</h2>
-<p><strong>The forecast does not update.</strong> Check your internet connection, then open the app again.</p>
-<p><strong>My boat flag is missing.</strong> Open Settings in the app, then Tip jar, then Restore my flag, and type your name again if needed. Hidden worlds have no boat, and the boat stays in during thunderstorms.</p>
-<p><strong>I want a refund for a tip.</strong> Apple handles payments: ask at <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
-<p><strong>I am not getting notifications.</strong> Turn them on in the app under Settings, Notifications, and allow them for Lilliput in the iPhone's Settings.</p>
-<p><a href="privacy.html">Privacy policy</a></p>
-<p class="soft">Made by Syed Numan Ahmed. Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0). Forecasts are not official weather warnings.</p>
+<p class="statement">Most weather apps hand you numbers. Lilliput hands you a place. A little city that gets rained on, snowed under and lit up at dusk, right when you do.</p>
+
+<section class="build" aria-label="How the city is built">
+<div class="stage">
+<div class="stack" role="img" aria-label="The city assembling from its layers: sky, clouds, buildings, bridge, water, boat and weather">
+<div class="layers">
+<div class="sheetlayer"><img src="assets/layers/sky.jpg" alt="" width="704" height="1530" loading="lazy"></div>
+<div class="sheetlayer"><img src="assets/layers/heavens.png" alt="" width="704" height="1530" loading="lazy"></div>
+<div class="sheetlayer"><img src="assets/layers/city.png" alt="" width="704" height="1530" loading="lazy"></div>
+<div class="sheetlayer"><img src="assets/layers/bridge.png" alt="" width="704" height="1530" loading="lazy"></div>
+<div class="sheetlayer"><img src="assets/layers/water.png" alt="" width="704" height="1530" loading="lazy"></div>
+<div class="sheetlayer"><img src="assets/layers/shore.png" alt="" width="704" height="1530" loading="lazy"></div>
+<div class="sheetlayer"><img src="assets/layers/weather.png" alt="" width="704" height="1530" loading="lazy"></div>
+</div>
+<div class="frame"></div>
+<span class="island"></span>
+</div>
+<ol class="steps">
+<li><h3>First, the sky.</h3><p>Its colours follow the real height of the sun where you are.</p></li>
+<li><h3>Sun, moon, clouds.</h3><p>As cloudy as the forecast says, with tonight's real moon phase.</p></li>
+<li><h3>Then a city.</h3><p>Windows light up in the evening, and most go dark after midnight.</p></li>
+<li><h3>A bridge, and traffic.</h3><p>Busy at rush hour. Quiet in the small hours.</p></li>
+<li><h3>Water that remembers.</h3><p>It reflects everything above it, and roughens with wind and rain.</p></li>
+<li><h3>A boat sails by.</h3><p>Past the pines and the lighthouse.</p></li>
+<li><h3>And then, your weather.</h3><p>Rain, snow, fog and lightning, in front of it all.</p></li>
+<li><h3><span class="glow">Together, it's your sky.</span></h3><p>All drawn live on your iPhone.</p></li>
+</ol>
+</div>
+</section>
+
+<section class="day">
+<div class="pin">
+<h2 class="center">One whole day.<br><span class="glow">One tiny city.</span></h2>
+<div class="viewer">
+<canvas role="img" aria-label="A day passing over the city: sunset, a snowy night, morning, rain and a rainbow"></canvas>
+<div class="stills">
+<img src="assets/day/05.jpg" alt="The harbour city at golden hour" width="1280" height="800" loading="lazy">
+<img src="assets/day/26.jpg" alt="The city on a snowy night" width="1280" height="800" loading="lazy">
+<img src="assets/day/57.jpg" alt="A rainbow over the city after rain" width="1280" height="800" loading="lazy">
+</div>
+<div class="readout">
+<div class="clock"></div>
+<p class="sky-now"></p>
+<div class="track"><i></i></div>
+<p class="caption"></p>
+</div>
+<p class="note">Weather staged for this page. The scenery is drawn by the app's own code.</p>
+</div>
+</div>
+</section>
+
+<section class="tour">
+<div>
+<div class="beat"><div><h3>Drag into tomorrow.</h3><p>Slide along the ribbon and watch the next 24 hours happen, with a tap in your hand for every hour.</p></div><div class="phone"><div class="screen"><img src="assets/time.jpg" alt="The home screen with the time ribbon" width="522" height="1130" loading="lazy"></div><span class="island"></span></div></div>
+<div class="beat"><div><h3>Press and hold. Feel it.</h3><p>Hear and feel the rain, the wind or the snow. On a clear night, listen to crickets.</p></div><div class="phone"><div class="screen"><img src="assets/rain.jpg" alt="The city in the rain" width="522" height="1130" loading="lazy"></div><span class="island"></span></div></div>
+<div class="beat"><div><h3>It answers back.</h3><p>Tap a car and it honks. Tap the clock tower and it chimes.</p></div><div class="phone"><div class="screen"><img src="assets/snow.jpg" alt="The city in falling snow at night" width="522" height="1130" loading="lazy"></div><span class="island"></span></div></div>
+<div class="beat"><div><h3>Ten hidden worlds.</h3><p>Look up certain famous places and see what takes your city's place.</p></div><div class="phone"><div class="screen"><img src="assets/aurora.jpg" alt="A hidden world under an aurora" width="522" height="1130" loading="lazy"></div><span class="island"></span></div></div>
+<div class="beat"><div><h3>Dressed for the occasion.</h3><p>For a few days around nine festivals, the whole city joins in.</p></div><div class="phone"><div class="screen"><img src="assets/festive.jpg" alt="The city dressed for a festival" width="522" height="1130" loading="lazy"></div><span class="island"></span></div></div>
+</div>
+<div class="holder" aria-hidden="true"><div><div class="phone"><div class="screen"><img src="assets/time.jpg" alt="" width="522" height="1130" loading="lazy" class="on"><img src="assets/rain.jpg" alt="" width="522" height="1130" loading="lazy"><img src="assets/snow.jpg" alt="" width="522" height="1130" loading="lazy"><img src="assets/aurora.jpg" alt="" width="522" height="1130" loading="lazy"><img src="assets/festive.jpg" alt="" width="522" height="1130" loading="lazy"></div><span class="island"></span></div></div></div>
+</section>
+
+<section class="cities">
+<h2 class="rise">Four cities.<br><span class="glow">Pick yours.</span></h2>
+<div class="phone"><div class="screen"><img src="assets/city-harbour.jpg" alt="The Harbour city style" width="704" height="1530" loading="lazy" class="on"><img src="assets/city-kyoto.jpg" alt="The Blossom Garden city style" width="704" height="1530" loading="lazy"><img src="assets/city-canal.jpg" alt="The Canal Town city style" width="704" height="1530" loading="lazy"><img src="assets/city-metro.jpg" alt="The Big City city style" width="704" height="1530" loading="lazy"></div><span class="island"></span></div>
+<div class="picker" role="group" aria-label="City style"><button type="button" aria-pressed="true" data-blurb="A red bridge, a clock tower and a lighthouse.">Harbour</button><button type="button" aria-pressed="false" data-blurb="A pagoda, an arched bridge and cherry blossom.">Blossom Garden</button><button type="button" aria-pressed="false" data-blurb="Gabled houses, stone arches and a windmill.">Canal Town</button><button type="button" aria-pressed="false" data-blurb="Skyscrapers, stone towers and yellow cabs.">Big City</button></div>
+<p class="blurb" aria-live="polite">A red bridge, a clock tower and a lighthouse.</p>
+</section>
+
+<section class="details">
+<h2 class="center rise">Small city.<br><span class="glow">Big on detail.</span></h2>
+<div class="bento">
+<div class="tile broad rise"><span class="big glow">3 sizes</span><h3>Widgets</h3><p>Three sizes for the Home Screen, plus the Lock Screen.</p></div>
+<div class="tile broad rise"><span class="big glow">2 a day</span><h3>Gentle notifications</h3><p>A morning briefing or a heads-up before rain. Off until you choose, and never more than two a day.</p></div>
+<div class="tile rise"><span class="big glow">0</span><h3>Ads or accounts</h3><p>Free to use, with nothing to sign up for.</p></div>
+<div class="tile rise"><span class="big glow">24 h</span><h3>The forecast</h3><p>Hourly and daily, in °C or °F, with a panorama in landscape.</p></div>
+<div class="tile rise"><span class="big glow">≈1 km</span><h3>Private by design</h3><p>Location is optional, and rounded to about 1 km before it's sent to fetch your forecast.</p></div>
+<div class="tile broad rise"><h3>Calm when you want it</h3><p>Switches for sound, haptics and motion. Lilliput also follows Reduce Motion on your iPhone.</p></div>
+<div class="tile broad rise"><h3>A tip jar</h3><p>Leave a tip if you like, and a flag with your chosen name flies from your city's boat.</p></div>
+</div>
+</section>
+
+<section class="closing">
+<img src="assets/icon.png" alt="" width="108" height="108">
+<h2 class="rise">Lilliput.<br><span class="glow">Look up.</span></h2>
+<span class="soon">Coming soon to iPhone</span>
+</section>
 </main>
+<script type="application/json" id="frames">[[1047,18,"Partly cloudy"],[1052,18,"Partly cloudy"],[1055,18,"Partly cloudy"],[1058,18,"Partly cloudy"],[1061,17,"Partly cloudy"],[1063,17,"Partly cloudy"],[1066,16,"Partly cloudy"],[1070,16,"Partly cloudy"],[1074,15,"Partly cloudy"],[1080,15,"Partly cloudy"],[1089,14,"Partly cloudy"],[1099,14,"Partly cloudy"],[1111,13,"Partly cloudy"],[1124,12,"Partly cloudy"],[1139,11,"Partly cloudy"],[1156,10,"Partly cloudy"],[1177,8,"Partly cloudy"],[1199,6,"Partly cloudy"],[1222,4,"Snow"],[1245,2,"Snow"],[1269,0,"Snow"],[1293,-1,"Snow"],[1318,-1,"Snow"],[1345,-2,"Snow"],[1375,-2,"Snow"],[1407,-2,"Snow"],[7,-3,"Snow"],[59,-3,"Snow"],[115,-3,"Snow"],[169,-3,"Snow"],[217,-3,"Snow"],[266,-2,"Partly cloudy"],[311,-2,"Partly cloudy"],[348,-1,"Partly cloudy"],[372,0,"Partly cloudy"],[390,2,"Clear"],[407,3,"Clear"],[427,4,"Clear"],[455,5,"Clear"],[490,6,"Clear"],[528,8,"Clear"],[567,9,"Partly cloudy"],[602,11,"Partly cloudy"],[631,12,"Partly cloudy"],[656,13,"Partly cloudy"],[679,13,"Overcast"],[701,13,"Rain"],[724,12,"Rain"],[748,12,"Rain"],[775,11,"Rain"],[804,11,"Rain"],[832,11,"Rain"],[860,11,"Rain"],[885,12,"Rain"],[907,13,"Rain"],[928,14,"Partly cloudy"],[948,14,"Rainbow"],[967,15,"Rainbow"],[983,15,"Rainbow"],[997,16,"Rainbow"]]</script>
+<script type="application/json" id="captions">[[0, "Golden hour. The sun goes down."], [9, "Dusk. The windows light up."], [18, "Night. Snow settles on the rooftops."], [33, "Morning. The city wakes."], [44, "Here comes the rain."], [54, "The rain clears, and there's a rainbow."]]</script>
+<script src="assets/site.js"></script>
+<footer>
+<p><a href="./">Lilliput</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a></p>
+<p>Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0). Forecasts are not official weather warnings.</p>
+<p>© 2026 Syed Numan Ahmed</p>
+</footer>
 </body>
 </html>
